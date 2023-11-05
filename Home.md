@@ -1,1 +1,1 @@
-Welcome to the PvZHeroes-Modding-Wiki wiki!
+Welcome to the PvZHeroes Modding wiki!
